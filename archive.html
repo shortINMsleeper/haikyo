@@ -34,9 +34,9 @@
 <main class="page-body">
   <p class="kicker">ARCHIVE</p>
   <h1 style="font-size:clamp(2rem,6vw,3rem);margin-top:.75rem">図鑑</h1>
-  <p class="muted" style="max-width:36rem;margin-top:1rem">掲載の場所は記録のための再構成です。位置情報は載せていません。</p>
-  <div class="filters"><button class="btn ghost sm on" type="button" data-filter="all">すべて</button><button class="btn ghost sm" type="button" data-filter="park">遊園</button><button class="btn ghost sm" type="button" data-filter="hotel">宿</button><button class="btn ghost sm" type="button" data-filter="school">学校</button><button class="btn ghost sm" type="button" data-filter="village">集落</button><button class="btn ghost sm" type="button" data-filter="housing">団地</button><button class="btn ghost sm" type="button" data-filter="hospital">医療</button><button class="btn ghost sm" type="button" data-filter="onsen">温泉</button><button class="btn ghost sm" type="button" data-filter="station">駅</button><button class="btn ghost sm" type="button" data-filter="factory">工場</button><button class="btn ghost sm" type="button" data-filter="street">商店</button><button class="btn ghost sm" type="button" data-filter="leisure">娯楽</button><button class="btn ghost sm" type="button" data-filter="aquarium">水族</button></div>
-  <p class="meta" data-count style="margin:2rem 0 1rem">16 件</p>
+  <p class="muted" style="max-width:36rem;margin-top:1rem">掲載の場所は記録のための再構成です。位置情報は載せていません。立入禁止の場所は、近づくための頁ではありません。</p>
+  <div class="filters"><button class="btn ghost sm on" type="button" data-filter="all">すべて</button><button class="btn ghost sm" type="button" data-filter="park">遊園</button><button class="btn ghost sm" type="button" data-filter="hotel">宿</button><button class="btn ghost sm" type="button" data-filter="school">学校</button><button class="btn ghost sm" type="button" data-filter="village">集落</button><button class="btn ghost sm" type="button" data-filter="housing">団地</button><button class="btn ghost sm" type="button" data-filter="hospital">医療</button><button class="btn ghost sm" type="button" data-filter="onsen">温泉</button><button class="btn ghost sm" type="button" data-filter="station">駅</button><button class="btn ghost sm" type="button" data-filter="factory">工場</button><button class="btn ghost sm" type="button" data-filter="street">商店</button><button class="btn ghost sm" type="button" data-filter="leisure">娯楽</button><button class="btn ghost sm" type="button" data-filter="aquarium">水族</button><button class="btn ghost sm" type="button" data-hazard-toggle>立入禁止</button></div>
+  <p class="meta" data-count style="margin:2rem 0 1rem">22 件</p>
   <div class="grid-2">
     <a class="card" data-cat="park" href="sites/kiri-kanransha.html">
       <figure>
@@ -195,6 +195,66 @@
           <p class="meta">商店<span> / </span>千葉<span> / </span>1997閉</p>
           <h3>潮風ドライブイン</h3>
           <p>車寄せは空で、海だけが客の代わりに来る。</p>
+        </figcaption>
+      </figure>
+    </a>
+    <a class="card" data-cat="hotel" data-hazard="1" href="sites/kaketa-tou.html">
+      <figure>
+        <div class="frame"><img src="images/tower-ext.jpg" alt="欠けた塔"><span class="badge">立入禁止</span></div>
+        <figcaption>
+          <p class="meta">宿<span> / </span>和歌山<span> / </span>1996閉</p>
+          <h3>欠けた塔</h3>
+          <p>中層が抜け、海だけが部屋の代わりに通る。</p>
+        </figcaption>
+      </figure>
+    </a>
+    <a class="card" data-cat="factory" data-hazard="1" href="sites/kuroi-kodo.html">
+      <figure>
+        <div class="frame"><img src="images/mine-mouth.jpg" alt="黒い坑道"><span class="badge">立入禁止</span></div>
+        <figcaption>
+          <p class="meta">工場<span> / </span>福岡<span> / </span>1973閉</p>
+          <h3>黒い坑道</h3>
+          <p>坑木は腐り、先は闇と水に閉じている。</p>
+        </figcaption>
+      </figure>
+    </a>
+    <a class="card" data-cat="street" data-hazard="1" href="sites/sui-botsu-chika.html">
+      <figure>
+        <div class="frame"><img src="images/flood-stairs.jpg" alt="水没地下"><span class="badge">立入禁止</span></div>
+        <figcaption>
+          <p class="meta">商店<span> / </span>新潟<span> / </span>2004閉</p>
+          <h3>水没地下</h3>
+          <p>階段の途中で、通路は黒い水面になる。</p>
+        </figcaption>
+      </figure>
+    </a>
+    <a class="card" data-cat="housing" data-hazard="1" href="sites/shio-no-shima.html">
+      <figure>
+        <div class="frame"><img src="images/island-ext.jpg" alt="塩の島"><span class="badge">立入禁止</span></div>
+        <figcaption>
+          <p class="meta">団地<span> / </span>長崎<span> / </span>1974閉</p>
+          <h3>塩の島</h3>
+          <p>コンクリートの島は、壁から海が覗いている。</p>
+        </figcaption>
+      </figure>
+    </a>
+    <a class="card" data-cat="factory" data-hazard="1" href="sites/san-no-entotsu.html">
+      <figure>
+        <div class="frame"><img src="images/chem-ext.jpg" alt="酸の煙突"><span class="badge">立入禁止</span></div>
+        <figcaption>
+          <p class="meta">工場<span> / </span>富山<span> / </span>1988閉</p>
+          <h3>酸の煙突</h3>
+          <p>配管は破れ、床は薬品の色を忘れない。</p>
+        </figcaption>
+      </figure>
+    </a>
+    <a class="card" data-cat="onsen" data-hazard="1" href="sites/dangan-yuyado.html">
+      <figure>
+        <div class="frame"><img src="images/cliff-ext.jpg" alt="断崖の湯宿"><span class="badge">立入禁止</span></div>
+        <figcaption>
+          <p class="meta">温泉<span> / </span>高知<span> / </span>1991閉</p>
+          <h3>断崖の湯宿</h3>
+          <p>縁側の半分は、すでに海へ落ちている。</p>
         </figcaption>
       </figure>
     </a></div>

@@ -10,19 +10,32 @@
     });
   }
 
+  let hazardOnly = false;
+  let currentCat = "all";
+  function applyFilter() {
+    document.querySelectorAll("[data-cat]").forEach((card) => {
+      const catOk = currentCat === "all" || card.getAttribute("data-cat") === currentCat;
+      const hazOk = !hazardOnly || card.getAttribute("data-hazard") === "1";
+      card.style.display = catOk && hazOk ? "" : "none";
+    });
+    const n = [...document.querySelectorAll("[data-cat]")].filter((c) => c.style.display !== "none").length;
+    const count = document.querySelector("[data-count]");
+    if (count) count.textContent = n + " 件";
+  }
   document.querySelectorAll("[data-filter]").forEach((b) => {
     b.addEventListener("click", () => {
-      const cat = b.getAttribute("data-filter");
+      currentCat = b.getAttribute("data-filter") || "all";
       document.querySelectorAll("[data-filter]").forEach((x) => x.classList.toggle("on", x === b));
-      document.querySelectorAll("[data-cat]").forEach((card) => {
-        const show = cat === "all" || card.getAttribute("data-cat") === cat;
-        card.style.display = show ? "" : "none";
-      });
-      const n = [...document.querySelectorAll("[data-cat]")].filter((c) => c.style.display !== "none").length;
-      const count = document.querySelector("[data-count]");
-      if (count) count.textContent = n + " 件";
+      applyFilter();
     });
   });
+  const hazBtn = document.querySelector("[data-hazard-toggle]");
+  if (hazBtn) {
+    hazBtn.addEventListener("click", () => {
+      hazardOnly = hazBtn.classList.toggle("on");
+      applyFilter();
+    });
+  }
 
   const KEY_B = "zanei-bookmarks";
   const KEY_N = "zanei-notes";
